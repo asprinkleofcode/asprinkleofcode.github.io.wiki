@@ -1,1 +1,0 @@
-This is where I will document brand identity.
