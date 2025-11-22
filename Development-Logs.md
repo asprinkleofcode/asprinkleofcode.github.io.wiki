@@ -1,8 +1,9 @@
 # November 21, 2025
 
-# Summary
+## Summary
 With the header and footer established, next was creating a Landing Page. I thought it would be cute to perpetuate the stars on hover to the base landing page. 
 
+## Outcomes
 * Researched React project structures for when "Pages" are added. It seems that components that are used across pages goes in the components folder and pages go inside of a folder inside a pages folder. 
 * I also realized the colors were not matching up exactly between pages. I learned how you can centralize the colors into a single .css file, register it, and reference the colors in --var format everywhere. I'm not sold on it but it at least ensures consistency.
 * The Landing Page being complete marked a milestone completion. PR was raised and merged.
