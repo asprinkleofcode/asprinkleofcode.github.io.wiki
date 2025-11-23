@@ -4,10 +4,11 @@
 I wanted to take a day and establish a solid, software development process. I'm coming from a background in Azure Devops so exploring all the different functionalities in Github Projects has been fun. I created a couple of milestones and user stories. 
 
 ## Outcomes
-* Milestone for landing page was closed.
-* Milestone for About Me page was created
+* Milestone for landing page were closed.
+* Milestone for About Me page were created.
 * First User Stories were created. 
-* Wiki format was created to document the overall process and progress of the project
+* Wiki format was created to document the overall process and progress of the project.
+* Wireframes for the About Me page were created.
 
 
 # November 21, 2025
