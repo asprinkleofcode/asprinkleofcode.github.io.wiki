@@ -1,3 +1,17 @@
+# November 23, 2025
+
+## Summary
+Today, I developed the about me page fully.  I wanted to keep the "cute space" theme going so I played around with creating stars. I have a decent StarsComponent created that could use some more genericizing. There could be a future project where I make it a true library. I had some issues deploying the website since I forgot about the need for Hash routing. See lessons learned for more details.  
+
+## Outcomes
+* About Me primary page is deployed and matches the wireframe
+* Had a refresher on SPA and hash routing
+* Created a cute Star component for the background
+
+## Lessons Learned
+Anything following the '#' in websites configured to use HashRouting is rendered purley client-side. This is important for simple servers like github pages since no specific server side configuration will exist to map different paths to true routes. In hash routing, all routes will effectively map to the same index.html. It's the Javascript that will dynamimcally update the pages content.
+
+
 # November 22, 2025
 
 ## Summary
